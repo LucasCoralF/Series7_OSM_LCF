@@ -5,7 +5,7 @@
  Name="LCF_18_02.cdxml"
  BoundingBox="343.88 99.33 735 379.74"
  WindowPosition="0 0"
- WindowSize="-859045888 -1718026240"
+ WindowSize="-859045888 0"
  WindowIsZoomed="yes"
  FractionalWidths="yes"
  InterpretChemically="yes"
@@ -83,7 +83,7 @@
 </colortable><fonttable>
 <font id="3" charset="iso-8859-1" name="Arial"/>
 </fonttable><page
- id="306"
+ id="309"
  BoundingBox="0 0 1080 1439.50"
  HeaderPosition="36"
  FooterPosition="36"
@@ -99,15 +99,15 @@
  BoundingBox="570.27 130.27 664.84 137.63"
  Z="69"
 ><graphic
- id="304"
- SupersededBy="307"
+ id="307"
+ SupersededBy="310"
  BoundingBox="664.84 134.25 570.27 134.25"
  Z="68"
  GraphicType="Line"
  ArrowType="FullHead"
  HeadSize="2250"
 /><arrow
- id="307"
+ id="310"
  BoundingBox="570.27 130.27 664.84 137.63"
  Z="68"
  FillType="None"
@@ -190,7 +190,7 @@
  SymbolType="Minus"
 ><represent attribute="Charge" object="4"/></graphic></fragment><fragment
  id="17"
- BoundingBox="492.67 118.29 542.82 134.20"
+ BoundingBox="492.67 118.29 542.82 134.15"
  Z="79"
 ><n
  id="5"
@@ -221,7 +221,7 @@
  AS="N"
 ><t
  p="511.28 131.90"
- BoundingBox="492.67 123.62 511.28 134.20"
+ BoundingBox="492.67 123.62 511.28 134.15"
  LabelJustification="Right"
  Justification="Right"
  LabelAlignment="Right"
@@ -245,7 +245,7 @@
  SymbolType="Plus"
 ><represent attribute="Charge" object="7"/></graphic></fragment></group><fragment
  id="239"
- BoundingBox="343.88 99.33 413.62 154.92"
+ BoundingBox="343.88 99.33 399.94 154.92"
  Z="89"
 ><n
  id="240"
@@ -324,11 +324,6 @@
  p="399.73 112.18"
  Z="106"
  AS="N"
-/><n
- id="250"
- p="413.54 115.88"
- Z="108"
- AS="N"
 /><b
  id="251"
  Z="93"
@@ -390,12 +385,6 @@
  Z="107"
  B="248"
  E="249"
- BS="N"
-/><b
- id="261"
- Z="109"
- B="249"
- E="250"
  BS="N"
 /></fragment><fragment
  id="271"
@@ -547,19 +536,19 @@
  E="281"
  Order="2"
 /></fragment><scheme
- id="368"
+ id="371"
 ><step
- id="369"
+ id="372"
  ReactionStepReactants="239 294"
  ReactionStepProducts="271"
- ReactionStepArrows="304"
+ ReactionStepArrows="307"
 /></scheme><stoichiometrygrid
  id="295"
  p="364.96 199.74"
  Z="133"
 ><sgcomponent
  id="1"
- Width="5524684"
+ Width="5521408"
  ComponentIsReactant="yes"
  ComponentIsHeader="yes"
 ><sgdatum
@@ -569,7 +558,7 @@
  SGPropertyType="1"
  IsReadOnly="yes"
 ><objecttag
- id="308"
+ id="311"
  TagType="String"
  Name="65792"
 ><t
@@ -583,7 +572,7 @@
  SGPropertyType="2"
  IsReadOnly="yes"
 ><objecttag
- id="309"
+ id="312"
  TagType="String"
  Name="131328"
 ><t
@@ -599,7 +588,7 @@
  IsHidden="yes"
  Visible="no"
 ><objecttag
- id="310"
+ id="313"
  TagType="String"
  Visible="no"
  Name="327936"
@@ -616,7 +605,7 @@
  SGPropertyType="4"
  IsReadOnly="yes"
 ><objecttag
- id="311"
+ id="314"
  TagType="String"
  Name="262400"
 ><t
@@ -630,7 +619,7 @@
  SGPropertyType="6"
  IsReadOnly="yes"
 ><objecttag
- id="312"
+ id="315"
  TagType="String"
  Name="393472"
 ><t
@@ -644,7 +633,7 @@
  SGPropertyType="7"
  IsReadOnly="yes"
 ><objecttag
- id="313"
+ id="316"
  TagType="String"
  Name="459008"
 ><t
@@ -658,7 +647,7 @@
  SGPropertyType="8"
  IsReadOnly="yes"
 ><objecttag
- id="314"
+ id="317"
  TagType="String"
  Name="524544"
 ><t
@@ -672,7 +661,7 @@
  SGPropertyType="10"
  IsReadOnly="yes"
 ><objecttag
- id="315"
+ id="318"
  TagType="String"
  Name="655616"
 ><t
@@ -686,7 +675,7 @@
  SGPropertyType="12"
  IsReadOnly="yes"
 ><objecttag
- id="316"
+ id="319"
  TagType="String"
  Name="786688"
 ><t
@@ -700,7 +689,7 @@
  SGPropertyType="9"
  IsReadOnly="yes"
 ><objecttag
- id="317"
+ id="320"
  TagType="String"
  Name="590080"
 ><t
@@ -714,7 +703,7 @@
  SGPropertyType="13"
  IsReadOnly="yes"
 ><objecttag
- id="318"
+ id="321"
  TagType="String"
  Name="852224"
 ><t
@@ -728,7 +717,7 @@
  SGPropertyType="14"
  IsReadOnly="yes"
 ><objecttag
- id="319"
+ id="322"
  TagType="String"
  Name="917760"
 ><t
@@ -746,12 +735,12 @@
  SGPropertyType="1"
  IsReadOnly="yes"
 ><objecttag
- id="320"
+ id="323"
  TagType="String"
  Name="66048"
 ><t
- p="583.76 225.99"
- BoundingBox="583.76 217.04 620.47 228.54"
+ p="583.71 225.99"
+ BoundingBox="583.71 217.04 620.42 228.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Formula</s></t></objecttag></sgdatum><sgdatum
  id="131584"
@@ -760,12 +749,12 @@
  SGPropertyType="2"
  IsReadOnly="yes"
 ><objecttag
- id="321"
+ id="324"
  TagType="String"
  Name="131584"
 ><t
- p="583.76 240.99"
- BoundingBox="583.76 232.04 601.56 243.54"
+ p="583.71 240.99"
+ BoundingBox="583.71 232.04 601.51 243.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">MW</s></t></objecttag></sgdatum><sgdatum
  id="328192"
@@ -776,7 +765,7 @@
  IsHidden="yes"
  Visible="no"
 ><objecttag
- id="322"
+ id="325"
  TagType="String"
  Visible="no"
  Name="328192"
@@ -793,12 +782,12 @@
  SGPropertyType="6"
  IsReadOnly="yes"
 ><objecttag
- id="323"
+ id="326"
  TagType="String"
  Name="393728"
 ><t
- p="583.76 255.99"
- BoundingBox="583.76 247.04 635.48 258.54"
+ p="583.71 255.99"
+ BoundingBox="583.71 247.04 635.43 258.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Equivalents</s></t></objecttag></sgdatum><sgdatum
  id="1442304"
@@ -807,12 +796,12 @@
  SGPropertyType="22"
  IsReadOnly="yes"
 ><objecttag
- id="324"
+ id="327"
  TagType="String"
  Name="1442304"
 ><t
- p="583.76 270.99"
- BoundingBox="583.76 262.04 643.28 273.54"
+ p="583.71 270.99"
+ BoundingBox="583.71 262.04 643.23 273.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">%Completion</s></t></objecttag></sgdatum><sgdatum
  id="983552"
@@ -821,12 +810,12 @@
  SGPropertyType="15"
  IsReadOnly="yes"
 ><objecttag
- id="325"
+ id="328"
  TagType="String"
  Name="983552"
 ><t
- p="583.76 285.99"
- BoundingBox="583.76 277.04 652.19 288.54"
+ p="583.71 285.99"
+ BoundingBox="583.71 277.04 652.14 288.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Expected Mass</s></t></objecttag></sgdatum><sgdatum
  id="1049088"
@@ -835,12 +824,12 @@
  SGPropertyType="16"
  IsReadOnly="yes"
 ><objecttag
- id="326"
+ id="329"
  TagType="String"
  Name="1049088"
 ><t
- p="583.76 300.99"
- BoundingBox="583.76 292.04 654.97 303.54"
+ p="583.71 300.99"
+ BoundingBox="583.71 292.04 654.92 303.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Expected Moles</s></t></objecttag></sgdatum><sgdatum
  id="1114624"
@@ -849,12 +838,12 @@
  SGPropertyType="17"
  IsReadOnly="yes"
 ><objecttag
- id="327"
+ id="330"
  TagType="String"
  Name="1114624"
 ><t
- p="583.76 315.99"
- BoundingBox="583.76 307.04 654.98 318.54"
+ p="583.71 315.99"
+ BoundingBox="583.71 307.04 654.93 318.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Measured Mass</s></t></objecttag></sgdatum><sgdatum
  id="1180160"
@@ -863,12 +852,12 @@
  SGPropertyType="18"
  IsReadOnly="yes"
 ><objecttag
- id="328"
+ id="331"
  TagType="String"
  Name="1180160"
 ><t
- p="583.76 330.99"
- BoundingBox="583.76 322.04 609.36 333.54"
+ p="583.71 330.99"
+ BoundingBox="583.71 322.04 609.31 333.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Purity</s></t></objecttag></sgdatum><sgdatum
  id="1245696"
@@ -877,12 +866,12 @@
  SGPropertyType="19"
  IsReadOnly="yes"
 ><objecttag
- id="329"
+ id="332"
  TagType="String"
  Name="1245696"
 ><t
- p="583.76 345.99"
- BoundingBox="583.76 337.04 644.98 348.54"
+ p="583.71 345.99"
+ BoundingBox="583.71 337.04 644.93 348.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Product Mass</s></t></objecttag></sgdatum><sgdatum
  id="1311232"
@@ -891,12 +880,12 @@
  SGPropertyType="20"
  IsReadOnly="yes"
 ><objecttag
- id="330"
+ id="333"
  TagType="String"
  Name="1311232"
 ><t
- p="583.76 360.99"
- BoundingBox="583.76 352.04 647.76 363.54"
+ p="583.71 360.99"
+ BoundingBox="583.71 352.04 647.71 363.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">Product Moles</s></t></objecttag></sgdatum><sgdatum
  id="1376768"
@@ -905,12 +894,12 @@
  SGPropertyType="21"
  IsReadOnly="yes"
 ><objecttag
- id="331"
+ id="334"
  TagType="String"
  Name="1376768"
 ><t
- p="583.76 375.99"
- BoundingBox="583.76 367.04 614.90 378.54"
+ p="583.71 375.99"
+ BoundingBox="583.71 367.04 614.85 378.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">%Yield</s></t></objecttag></sgdatum></sgcomponent><sgcomponent
  id="3"
@@ -924,37 +913,37 @@
  SGPropertyType="1"
  IsReadOnly="yes"
 ><objecttag
- id="332"
+ id="335"
  TagType="String"
  Name="66304"
 ><t
- p="456.76 225.99"
- BoundingBox="456.76 216.74 498.74 228.49"
+ p="456.71 225.99"
+ BoundingBox="456.71 216.74 498.69 228.49"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="97">C7H9NO3</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="97">C6H7NO3</s></t></objecttag></sgdatum><sgdatum
  id="131840"
  SGDataType="3"
- SGDataValue="155.153"
+ SGDataValue="141.126"
  SGPropertyType="2"
  IsReadOnly="yes"
 ><objecttag
- id="333"
+ id="336"
  TagType="String"
  Name="131840"
 ><t
- p="456.76 240.99"
- BoundingBox="456.76 232.04 487.37 243.54"
+ p="456.71 240.99"
+ BoundingBox="456.71 232.04 487.32 243.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">155,15</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">141,13</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
  id="328448"
  SGDataType="3"
- SGDataValue="0.00460835"
+ SGDataValue="0.00506639"
  SGPropertyType="5"
  IsReadOnly="yes"
  IsHidden="yes"
  Visible="no"
 ><objecttag
- id="334"
+ id="337"
  TagType="String"
  Visible="no"
  Name="328448"
@@ -964,7 +953,7 @@
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">4,61</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">5,07</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="262912"
  SGDataType="1"
  SGDataValue="1"
@@ -972,12 +961,12 @@
  IsReadOnly="yes"
  IsEdited="yes"
 ><objecttag
- id="335"
+ id="338"
  TagType="String"
  Name="262912"
 ><t
- p="456.76 255.99"
- BoundingBox="456.76 246.74 474.55 258.49"
+ p="456.71 255.99"
+ BoundingBox="456.71 246.74 474.50 258.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="99">Yes</s></t></objecttag></sgdatum><sgdatum
  id="393984"
@@ -986,12 +975,12 @@
  SGPropertyType="6"
  IsEdited="yes"
 ><objecttag
- id="336"
+ id="339"
  TagType="String"
  Name="393984"
 ><t
- p="456.76 270.99"
- BoundingBox="456.76 261.74 476.24 273.49"
+ p="456.71 270.99"
+ BoundingBox="456.71 261.74 476.19 273.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="99">1,00</s><s font="3" size="7.5" color="0" face="99"></s></t></objecttag></sgdatum><sgdatum
  id="459520"
@@ -1000,12 +989,12 @@
  SGPropertyType="7"
  IsEdited="yes"
 ><objecttag
- id="337"
+ id="340"
  TagType="String"
  Name="459520"
 ><t
- p="456.76 285.99"
- BoundingBox="456.76 276.74 498.64 288.49"
+ p="456.71 285.99"
+ BoundingBox="456.71 276.74 498.59 288.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="99">715,00</s><s font="3" size="7.5" color="0" face="99">m</s><s font="3" size="7.5" color="0" face="99">g</s><s font="3" size="7.5" color="0" face="99"></s></t></objecttag></sgdatum><sgdatum
  id="525056"
@@ -1013,13 +1002,13 @@
  SGDataValue="1"
  SGPropertyType="8"
 ><objecttag
- id="338"
+ id="341"
  TagType="String"
  Visible="no"
  Name="525056"
 ><t
- p="456.76 300.99"
- BoundingBox="456.76 292.04 494.04 303.54"
+ p="456.71 300.99"
+ BoundingBox="456.71 292.04 493.99 303.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1029,73 +1018,73 @@
  SGDataValue="0"
  SGPropertyType="10"
 ><objecttag
- id="339"
+ id="342"
  TagType="String"
  Visible="no"
  Name="656128"
 ><t
- p="456.76 315.99"
- BoundingBox="456.76 307.04 482.49 318.54"
+ p="456.71 315.99"
+ BoundingBox="456.71 307.04 482.44 318.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">M</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">M</s></t></objecttag></sgdatum><sgdatum
  id="787200"
  SGDataType="3"
  SGDataValue="0"
  SGPropertyType="12"
 ><objecttag
- id="340"
+ id="343"
  TagType="String"
  Visible="no"
  Name="787200"
 ><t
- p="456.76 330.99"
- BoundingBox="456.76 322.04 492.94 333.54"
+ p="456.71 330.99"
+ BoundingBox="456.71 322.04 492.89 333.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96">/mL</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">g/mL</s></t></objecttag></sgdatum><sgdatum
  id="590592"
  SGDataType="3"
  SGDataValue="0"
  SGPropertyType="9"
 ><objecttag
- id="341"
+ id="344"
  TagType="String"
  Visible="no"
  Name="590592"
 ><t
- p="456.76 345.99"
- BoundingBox="456.76 337.04 486.67 348.54"
+ p="456.71 345.99"
+ BoundingBox="456.71 337.04 486.62 348.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">L</s></t></objecttag></sgdatum><sgdatum
  id="852736"
  SGDataType="3"
- SGDataValue="0.00460835"
+ SGDataValue="0.00506639"
  SGPropertyType="13"
 ><objecttag
- id="342"
+ id="345"
  TagType="String"
  Name="852736"
 ><t
- p="456.76 360.99"
- BoundingBox="456.76 352.04 494.58 363.54"
+ p="456.71 360.99"
+ BoundingBox="456.71 352.04 494.53 363.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">4,61</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">5,07</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="918272"
  SGDataType="3"
  SGDataValue="0.715"
  SGPropertyType="14"
 ><objecttag
- id="343"
+ id="346"
  TagType="String"
  Name="918272"
 ><t
- p="456.76 375.99"
- BoundingBox="456.76 367.04 497.79 378.54"
+ p="456.71 375.99"
+ BoundingBox="456.71 367.04 497.74 378.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">715,00</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum></sgcomponent><sgcomponent
  id="4"
@@ -1109,12 +1098,12 @@
  SGPropertyType="1"
  IsReadOnly="yes"
 ><objecttag
- id="344"
+ id="347"
  TagType="String"
  Name="66560"
 ><t
- p="518.76 225.99"
- BoundingBox="518.76 216.74 564.91 228.49"
+ p="518.71 225.99"
+ BoundingBox="518.71 216.74 564.86 228.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="97">C3H8N2O2</s></t></objecttag></sgdatum><sgdatum
  id="132096"
@@ -1123,23 +1112,23 @@
  SGPropertyType="2"
  IsReadOnly="yes"
 ><objecttag
- id="345"
+ id="348"
  TagType="String"
  Name="132096"
 ><t
- p="518.76 240.99"
- BoundingBox="518.76 232.04 549.37 243.54"
+ p="518.71 240.99"
+ BoundingBox="518.71 232.04 549.32 243.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">104,11</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
  id="328704"
  SGDataType="3"
- SGDataValue="0.00460835"
+ SGDataValue="0.00506639"
  SGPropertyType="5"
  IsReadOnly="yes"
  IsHidden="yes"
  Visible="no"
 ><objecttag
- id="346"
+ id="349"
  TagType="String"
  Visible="no"
  Name="328704"
@@ -1149,19 +1138,19 @@
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">4,61</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">5,07</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="263168"
  SGDataType="1"
  SGDataValue="0"
  SGPropertyType="4"
  IsReadOnly="yes"
 ><objecttag
- id="347"
+ id="350"
  TagType="String"
  Name="263168"
 ><t
- p="518.76 255.99"
- BoundingBox="518.76 247.04 531.54 258.54"
+ p="518.71 255.99"
+ BoundingBox="518.71 247.04 531.49 258.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">No</s></t></objecttag></sgdatum><sgdatum
  id="394240"
@@ -1170,39 +1159,39 @@
  SGPropertyType="6"
  IsEdited="yes"
 ><objecttag
- id="348"
+ id="351"
  TagType="String"
  Name="394240"
 ><t
- p="518.76 270.99"
- BoundingBox="518.76 261.74 538.24 273.49"
+ p="518.71 270.99"
+ BoundingBox="518.71 261.74 538.19 273.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="99">2,00</s><s font="3" size="7.5" color="0" face="99"></s></t></objecttag></sgdatum><sgdatum
  id="459776"
  SGDataType="3"
- SGDataValue="0.959542"
+ SGDataValue="1.05491"
  SGPropertyType="7"
 ><objecttag
- id="349"
+ id="352"
  TagType="String"
  Name="459776"
 ><t
- p="518.76 285.99"
- BoundingBox="518.76 277.04 559.79 288.54"
+ p="518.71 285.99"
+ BoundingBox="518.71 277.04 542.37 288.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">959,54</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">1,05</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
  id="525312"
  SGDataType="3"
  SGDataValue="1"
  SGPropertyType="8"
 ><objecttag
- id="350"
+ id="353"
  TagType="String"
  Visible="no"
  Name="525312"
 ><t
- p="518.76 300.99"
- BoundingBox="518.76 292.04 556.04 303.54"
+ p="518.71 300.99"
+ BoundingBox="518.71 292.04 555.99 303.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1212,13 +1201,13 @@
  SGDataValue="0"
  SGPropertyType="10"
 ><objecttag
- id="351"
+ id="354"
  TagType="String"
  Visible="no"
  Name="656384"
 ><t
- p="518.76 315.99"
- BoundingBox="518.76 307.04 544.49 318.54"
+ p="518.71 315.99"
+ BoundingBox="518.71 307.04 544.44 318.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1228,13 +1217,13 @@
  SGDataValue="0"
  SGPropertyType="12"
 ><objecttag
- id="352"
+ id="355"
  TagType="String"
  Visible="no"
  Name="787456"
 ><t
- p="518.76 330.99"
- BoundingBox="518.76 322.04 554.94 333.54"
+ p="518.71 330.99"
+ BoundingBox="518.71 322.04 554.89 333.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1244,43 +1233,43 @@
  SGDataValue="0"
  SGPropertyType="9"
 ><objecttag
- id="353"
+ id="356"
  TagType="String"
  Visible="no"
  Name="590848"
 ><t
- p="518.76 345.99"
- BoundingBox="518.76 337.04 548.67 348.54"
+ p="518.71 345.99"
+ BoundingBox="518.71 337.04 548.62 348.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">0,00</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">L</s></t></objecttag></sgdatum><sgdatum
  id="852992"
  SGDataType="3"
- SGDataValue="0.00921671"
+ SGDataValue="0.0101328"
  SGPropertyType="13"
 ><objecttag
- id="354"
+ id="357"
  TagType="String"
  Name="852992"
 ><t
- p="518.76 360.99"
- BoundingBox="518.76 352.04 556.58 363.54"
+ p="518.71 360.99"
+ BoundingBox="518.71 352.04 562.09 363.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">9,22</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">10,13</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="918528"
  SGDataType="3"
- SGDataValue="0.959542"
+ SGDataValue="1.05491"
  SGPropertyType="14"
 ><objecttag
- id="355"
+ id="358"
  TagType="String"
  Name="918528"
 ><t
- p="518.76 375.99"
- BoundingBox="518.76 367.04 559.79 378.54"
+ p="518.71 375.99"
+ BoundingBox="518.71 367.04 542.37 378.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">959,54</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum></sgcomponent><sgcomponent
+><s font="3" size="10" color="0" face="96">1,05</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum></sgcomponent><sgcomponent
  id="5"
  Width="4063232"
  ComponentReferenceID="271"
@@ -1291,12 +1280,12 @@
  SGPropertyType="1"
  IsReadOnly="yes"
 ><objecttag
- id="356"
+ id="359"
  TagType="String"
  Name="66816"
 ><t
- p="669.76 225.99"
- BoundingBox="669.76 216.74 715.91 228.49"
+ p="669.71 225.99"
+ BoundingBox="669.71 216.74 715.86 228.49"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="97">C6H4N2O2</s></t></objecttag></sgdatum><sgdatum
  id="132352"
@@ -1305,23 +1294,23 @@
  SGPropertyType="2"
  IsReadOnly="yes"
 ><objecttag
- id="357"
+ id="360"
  TagType="String"
  Name="132352"
 ><t
- p="669.76 240.99"
- BoundingBox="669.76 232.04 700.37 243.54"
+ p="669.71 240.99"
+ BoundingBox="669.71 232.04 700.32 243.54"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">136,11</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
  id="328960"
  SGDataType="3"
- SGDataValue="0.00460835"
+ SGDataValue="0.00506639"
  SGPropertyType="5"
  IsReadOnly="yes"
  IsHidden="yes"
  Visible="no"
 ><objecttag
- id="358"
+ id="361"
  TagType="String"
  Visible="no"
  Name="328960"
@@ -1331,19 +1320,19 @@
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">4,61</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">5,07</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="394496"
  SGDataType="3"
  SGDataValue="1"
  SGPropertyType="6"
 ><objecttag
- id="359"
+ id="362"
  TagType="String"
  Visible="no"
  Name="394496"
 ><t
- p="669.76 255.99"
- BoundingBox="669.76 247.04 689.24 258.54"
+ p="669.71 255.99"
+ BoundingBox="669.71 247.04 689.19 258.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1353,57 +1342,57 @@
  SGDataValue="1"
  SGPropertyType="22"
 ><objecttag
- id="360"
+ id="363"
  TagType="String"
  Visible="no"
  Name="1443072"
 ><t
- p="669.76 270.99"
- BoundingBox="669.76 262.04 707.04 273.54"
+ p="669.71 270.99"
+ BoundingBox="669.71 262.04 706.99 273.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
 ><s font="3" size="10" color="0" face="96">100.00</s><s font="3" size="7.5" color="0" face="96">%</s></t></objecttag></sgdatum><sgdatum
  id="984320"
  SGDataType="3"
- SGDataValue="0.627243"
+ SGDataValue="0.689587"
  SGPropertyType="15"
  IsReadOnly="yes"
 ><objecttag
- id="361"
+ id="364"
  TagType="String"
  Name="984320"
 ><t
- p="669.76 285.99"
- BoundingBox="669.76 277.04 710.79 288.54"
+ p="669.71 285.99"
+ BoundingBox="669.71 277.04 710.74 288.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">627,24</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">689,59</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">g</s><s font="3" size="7.5" color="0" face="96"></s></t></objecttag></sgdatum><sgdatum
  id="1049856"
  SGDataType="3"
- SGDataValue="0.00460835"
+ SGDataValue="0.00506639"
  SGPropertyType="16"
  IsReadOnly="yes"
 ><objecttag
- id="362"
+ id="365"
  TagType="String"
  Name="1049856"
 ><t
- p="669.76 300.99"
- BoundingBox="669.76 292.04 707.58 303.54"
+ p="669.71 300.99"
+ BoundingBox="669.71 292.04 707.53 303.54"
  LineHeight="auto"
-><s font="3" size="10" color="0" face="96">4,61</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
+><s font="3" size="10" color="0" face="96">5,07</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">m</s><s font="3" size="7.5" color="0" face="96">ol</s></t></objecttag></sgdatum><sgdatum
  id="1115392"
  SGDataType="3"
  SGDataValue="0"
  SGPropertyType="17"
 ><objecttag
- id="363"
+ id="366"
  TagType="String"
  Visible="no"
  Name="1115392"
 ><t
- p="669.76 315.99"
- BoundingBox="669.76 307.04 693.42 318.54"
+ p="669.71 315.99"
+ BoundingBox="669.71 307.04 693.37 318.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1413,13 +1402,13 @@
  SGDataValue="1"
  SGPropertyType="18"
 ><objecttag
- id="364"
+ id="367"
  TagType="String"
  Visible="no"
  Name="1180928"
 ><t
- p="669.76 330.99"
- BoundingBox="669.76 322.04 707.04 333.54"
+ p="669.71 330.99"
+ BoundingBox="669.71 322.04 706.99 333.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1430,13 +1419,13 @@
  SGPropertyType="19"
  IsReadOnly="yes"
 ><objecttag
- id="365"
+ id="368"
  TagType="String"
  Visible="no"
  Name="1246464"
 ><t
- p="669.76 345.99"
- BoundingBox="669.76 337.04 693.42 348.54"
+ p="669.71 345.99"
+ BoundingBox="669.71 337.04 693.37 348.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1447,13 +1436,13 @@
  SGPropertyType="20"
  IsReadOnly="yes"
 ><objecttag
- id="366"
+ id="369"
  TagType="String"
  Visible="no"
  Name="1312000"
 ><t
- p="669.76 360.99"
- BoundingBox="669.76 352.04 701.33 363.54"
+ p="669.71 360.99"
+ BoundingBox="669.71 352.04 701.28 363.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
@@ -1464,13 +1453,13 @@
  SGPropertyType="21"
  IsReadOnly="yes"
 ><objecttag
- id="367"
+ id="370"
  TagType="String"
  Visible="no"
  Name="1377536"
 ><t
- p="669.76 375.99"
- BoundingBox="669.76 367.04 695.91 378.54"
+ p="669.71 375.99"
+ BoundingBox="669.71 367.04 695.86 378.54"
  Visible="no"
  IgnoreWarnings="yes"
  LineHeight="auto"
